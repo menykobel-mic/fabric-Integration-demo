@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "CopyPipeline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ba2425f7-3435-8fe1-4880-79929556797f"
+  }
+}
